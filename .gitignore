@@ -2,15 +2,19 @@
 # Assessment data and materials
 /data/
 /Freight_Rate_ML_Assessment.pdf
-/score.py
 
 # Technical report
 /docs/
 
 # Generated predictions and results
 /validation_predictions.csv
-/scorer_results/
 /catboost_info/
+
+# Ignoring generated files except final assessment results
+/scorer_results/*
+!/scorer_results/candidate_december.png
+!/scorer_results/december_chart_inputs.csv
+!/scorer_results/validation_predictions.csv
 
 # Python cache
 __pycache__/
