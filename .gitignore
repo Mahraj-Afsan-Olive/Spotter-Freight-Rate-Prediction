@@ -1,0 +1,36 @@
+
+# Assessment data and materials
+/data/
+/Freight_Rate_ML_Assessment.pdf
+/score.py
+
+# Technical report
+/docs/
+
+# Generated predictions and results
+/validation_predictions.csv
+/scorer_results/
+/catboost_info/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Environment and credentials
+.env
+.env.*
+.venv/
+venv/
+
+# Operating system files
+.DS_Store
+Thumbs.db
